@@ -1,0 +1,6 @@
+{
+  "name": "AI Income OS",
+  "description": "Help Nigerians increase their income through a single mobile-first platform connecting users to jobs, freelance gigs, grants, scholarships, and income-generating skills.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
